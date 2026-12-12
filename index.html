@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pendaftaran Anggota - Himpunan Mahasiswa Teknologi Informasi</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#beranda" class="brand">HIMATI Kampus</a>
+      <nav aria-label="Navigasi Utama" class="nav-menu">
+        <a href="#profil">Profil</a>
+        <a href="#tujuan">Tujuan</a>
+        <a href="#kegiatan">Kegiatan</a>
+        <a href="#pendaftaran" class="nav-cta">Daftar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="beranda">
+    <!-- Profil Organisasi -->
+    <section id="profil" class="hero">
+      <div class="container">
+        <span class="badge">Open Recruitment Anggota Baru</span>
+        <h1>Himpunan Mahasiswa Teknologi Informasi (HIMATI)</h1>
+        <p class="hero-desc">
+          Wadah pengembangan kompetensi akademik, kolaborasi proyek teknologi, dan kepemimpinan
+          mahasiswa untuk memberi dampak nyata bagi lingkungan kampus dan masyarakat.
+        </p>
+        <a href="#pendaftaran" class="btn-primary">Formulir Pendaftaran Anggota</a>
+      </div>
+    </section>
+
+    <!-- Tujuan Organisasi -->
+    <section id="tujuan" class="section">
+      <div class="container">
+        <h2>Tujuan Organisasi</h2>
+        <p class="section-subtitle">Arah gerak organisasi dalam membina anggota baru:</p>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Penguatan Kompetensi</h3>
+            <p>Meningkatkan keterampilan teknis, analisis masalah, dan literasi digital anggota melalui pembelajaran kolaboratif.</p>
+          </article>
+          <article class="card">
+            <h3>Kolaborasi &amp; Kepemimpinan</h3>
+            <p>Melatih kerja tim, manajemen proyek, dan komunikasi efektif dalam merancang program kerja organisasi.</p>
+          </article>
+          <article class="card">
+            <h3>Kontribusi Kampus</h3>
+            <p>Mendorong inovasi mahasiswa dalam mendukung kegiatan akademik, publikasi ilmiah, dan pengabdian masyarakat.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Informasi Kegiatan -->
+    <section id="kegiatan" class="section section-alt">
+      <div class="container">
+        <h2>Informasi Kegiatan</h2>
+        <p class="section-subtitle">Program rutin yang diikuti oleh seluruh anggota:</p>
+        <div class="grid-2">
+          <article class="card">
+            <h3>Workshop &amp; Kelas Praktik</h3>
+            <p>Pelatihan rutin pengembangan web, basis data, desain antarmuka, dan praktik rekayasa perangkat lunak bersama mentor dan alumni.</p>
+          </article>
+          <article class="card">
+            <h3>Study Club &amp; Proyek Tim</h3>
+            <p>Kelompok belajar mingguan untuk membangun aplikasi internal kampus, riset mini, dan persiapan kompetisi tingkat nasional.</p>
+          </article>
+          <article class="card">
+            <h3>Seminar &amp; Berbagi Ilmu</h3>
+            <p>Diskusi terbuka dan kuliah tamu bertema teknologi terkini, karier IT, serta etika digital bagi mahasiswa.</p>
+          </article>
+          <article class="card">
+            <h3>Pengabdian &amp; Sosialisasi</h3>
+            <p>Program edukasi teknologi informasi bagi siswa sekolah dan komunitas lokal untuk memperluas manfaat organisasi.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Formulir Pendaftaran -->
+    <section id="pendaftaran" class="section">
+      <div class="container">
+        <div class="form-wrapper">
+          <h2>Formulir Pendaftaran Anggota Baru</h2>
+          <p class="section-subtitle">Lengkapi seluruh data di bawah ini dengan benar.</p>
+
+          <form id="formPendaftaran" novalidate>
+            <div class="form-group">
+              <label for="namaLengkap">Nama Lengkap <span class="req">*</span></label>
+              <input type="text" id="namaLengkap" name="namaLengkap" placeholder="Contoh: Rina Kusuma">
+              <small class="error-msg" id="err-nama"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="nim">NIM <span class="req">*</span></label>
+              <input type="text" id="nim" name="nim" placeholder="Contoh: 231011400123">
+              <small class="error-msg" id="err-nim"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email <span class="req">*</span></label>
+              <input type="email" id="email" name="email" placeholder="Contoh: rina.kusuma@kampus.ac.id">
+              <small class="error-msg" id="err-email"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="prodi">Program Studi <span class="req">*</span></label>
+              <select id="prodi" name="prodi">
+                <option value="">-- Pilih Program Studi --</option>
+                <option value="Teknik Informatika">Teknik Informatika</option>
+                <option value="Sistem Informasi">Sistem Informasi</option>
+                <option value="Teknik Komputer">Teknik Komputer</option>
+                <option value="Teknologi Informasi">Teknologi Informasi</option>
+              </select>
+              <small class="error-msg" id="err-prodi"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="alasan">Alasan Bergabung <span class="req">*</span></label>
+              <textarea id="alasan" name="alasan" rows="4" placeholder="Tuliskan motivasi dan hal yang ingin Anda pelajari atau kontribusikan..."></textarea>
+              <small class="error-msg" id="err-alasan"></small>
+            </div>
+
+            <button type="submit" id="btnKirim" class="btn-primary btn-full">Kirim Pendaftaran</button>
+          </form>
+
+          <div id="notifikasiSukses" class="notif-sukses" role="status" aria-live="polite" hidden></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 HIMATI Kampus — Sistem Pendaftaran Anggota Organisasi Mahasiswa.</p>
+    </div>
+  </footer>
+</body>
+</html>
